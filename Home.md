@@ -1,1 +1,1 @@
-Welcome to the web-core wiki!
+* [[Usage]]
